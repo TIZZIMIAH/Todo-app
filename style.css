@@ -5,6 +5,10 @@ body {
     text-align: center;
 }
 
+h2 {
+    color: #38bdf8;
+}
+
 .container {
     margin: 50px auto;
     max-width: 400px;
